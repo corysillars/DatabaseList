@@ -15,6 +15,6 @@ public partial class FindPage : ContentPage
         movetemplate.SetBinding(TextCell.DetailProperty,"Rating");
 
         LstMovies.ItemTemplate = movetemplate;
-        LstMovies.ItemsSource = App.MovieList;
+        LstMovies.ItemsSource = App.MovieList.GetMovies();
     }
 }
